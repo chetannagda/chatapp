@@ -1,0 +1,6 @@
+{
+  "name": "P2P Group Chat",
+  "description": "A secure, ephemeral, peer-to-peer group chat room application with media sharing and full admin control.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
